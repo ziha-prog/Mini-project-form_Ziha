@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Create Form in HTML</h2>
+    <form>  
+        <h3>Student Registration Form</h3>
+        <label>Full Name: </label> <br>
+        <input type="text" name="fullName" placeholder="Enter your full name" required maxlength="50" required><br>
+        <label>Email: </label><br>
+        <input type="email" name="email" placeholder="Enter your email" maxlength="50" required><br>
+        <label>Password: </label><br>
+        <input type="password" name="password" placeholder="Enter your password" maxlength="50" required><br>
+        <label>Date of Birth: </label><br>
+        <input type="date" name="date" required><br>
+        <label>Class: </label><br>
+        <select name="class" required>
+            <option value="">Select your class</option>
+            <option value="X-1">Class X-1</option>
+            <option value="X-2">Class X-2</option>
+            <option value="X-3">Class X-3</option>
+        </select><br>
+        <label>Gender: </label><br>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female <br>
+        <label>Skills: </label><br>
+        <input type="checkbox" name="skills">Reading
+        <input type="checkbox" name="skills">Writing
+        <input type="checkbox" name="skills">Coding
+        <br>
+        <label> About Yourself:</label><br>
+        <textarea rows="5" cols="40" name="about" placeholder="Tell me about yourself" required></textarea>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
