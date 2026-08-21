@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Daftar Buku</title>
+</head>
+<body>
+    <h1>Daftar Koleksi Buku Perpustakaan</h1>
+    <h2>Koleksi Buku Saat Ini</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Judul Buku</th>
+                <th>Penulis</th>
+                <th>Tahun Terbit</th>
+                <th>Jumlah Halaman</th>
+                <th>Genre</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Filosofi Teras</td>
+                <td>Henry Manampiring</td>
+                <td>2018</td>
+                <td>346</td>
+                <td>Filosofi</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Atomic Habits</td>
+                <td>James Clear</td>
+                <td>2018</td>
+                <td>320</td>
+                <td>Pengembangan Diri</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Kitab Kawin</td>
+                <td>Laila Akhmad</td>
+                <td>2018</td>
+                <td>207</td>
+                <td>Horor</td>
+            </tr>
+        </tbody>
+        </table>
+        <h2>Tambah Buku Baru</h2>
+        <form>
+            <label for="judul">Judul Buku:</label>
+            <input type="text" id="judul" name="judul" required><br>
+            <label for="penulis">Penulis:</label>
+            <input type="text" id="penulis" name="penulis" required><br>
+            <label for="tahun">Tahun Terbit:</label>
+            <input type="number" id="tahun" name="tahun" required><br>
+            <label for="halaman">Jumlah Halaman:</label>
+            <input type="number" id="halaman" name="halaman" required><br>
+            <label for="genre">Genre:</label>
+            <select id="genre" name="genre" required><br>
+                <option value="">Pilih Genre</option>
+                <option value="Fiksi">Fiksi</option>
+                <option value="Non-Fiksi">Non-Fiksi</option>
+                <option value="Pengembangan Diri">Pengembangan Diri</option>
+                <option value="Filosofi">Filosofi</option>
+                <option value="Horor">Horor</option>
+            </select><br>
+            <button type="submit">Tambah Buku</button>
+        </form>
+        <h2>Syarat Penulisan pada Formulir</h2>
+        <ul> 
+            <li>Judul Buku: Harus diisi dan tidak boleh kosong.</li>
+            <li>Penulis: Harus diisi. Nama lengkap penulis. Maksimal 70 Karakter.</li>   
+            <li>Tahun Terbit: Harus diisi. Berupa angka tahun (eg:2023) Minimal tahun 1000, maksimal tahun saat ini 2026.</li>
+            <li>Jumlah Halaman: Harus diisi. Berupa angka jumlah halaman. Minimal 1 halaman.</li>
+            <li>Genre: Harus dipilih dari daftar yang tersedia.</li>
+        </ul>
+</body>
+</html>
